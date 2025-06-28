@@ -1,11 +1,11 @@
-package org.vectorspacedatabase.vectordb.embeddings;
+package com.codeembeddingrobustness.embeddings;
 
+import com.codeembeddingrobustness.document.Document;
+import com.codeembeddingrobustness.utility.GenericUtils;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.slf4j.LoggerFactory;
-import org.vectorspacedatabase.vectordb.document.Document;
 
 import org.slf4j.Logger;
-import org.vectorspacedatabase.vectordb.utility.GenericUtils;
 
 import java.io.IOException;
 import java.net.URI;

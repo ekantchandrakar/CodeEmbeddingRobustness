@@ -1,4 +1,4 @@
-package org.vectorspacedatabase.vectordb.embeddings;
+package com.codeembeddingrobustness.embeddings;
 
 import ai.djl.MalformedModelException;
 import ai.djl.inference.Predictor;
@@ -8,9 +8,9 @@ import ai.djl.huggingface.translator.TextEmbeddingTranslatorFactory;
 import ai.djl.repository.zoo.ZooModel;
 import ai.djl.training.util.ProgressBar;
 import ai.djl.translate.*;
+import com.codeembeddingrobustness.document.Document;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.vectorspacedatabase.vectordb.document.Document;
 
 import java.io.IOException;
 import java.util.*;

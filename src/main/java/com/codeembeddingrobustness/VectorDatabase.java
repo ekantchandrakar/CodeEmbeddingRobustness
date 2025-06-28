@@ -1,14 +1,14 @@
-package org.vectorspacedatabase.vectordb;
+package com.codeembeddingrobustness;
 
 import ai.djl.MalformedModelException;
 import ai.djl.repository.zoo.ModelNotFoundException;
+import com.codeembeddingrobustness.document.Document;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.vectorspacedatabase.vectordb.document.Document;
-import org.vectorspacedatabase.vectordb.embeddings.EmbeddingModel;
-import org.vectorspacedatabase.vectordb.embeddings.EmbeddingStrategy;
-import org.vectorspacedatabase.vectordb.embeddings.HuggingFaceEmbeddingModel;
-import org.vectorspacedatabase.vectordb.persistence.FileStorage;
+import com.codeembeddingrobustness.embeddings.EmbeddingModel;
+import com.codeembeddingrobustness.embeddings.EmbeddingStrategy;
+import com.codeembeddingrobustness.embeddings.HuggingFaceEmbeddingModel;
+import com.codeembeddingrobustness.persistence.FileStorage;
 
 import java.io.File;
 import java.io.IOException;

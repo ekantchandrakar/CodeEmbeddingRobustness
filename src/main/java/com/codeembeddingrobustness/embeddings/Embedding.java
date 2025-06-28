@@ -1,4 +1,4 @@
-package org.vectorspacedatabase.vectordb.embeddings;
+package com.codeembeddingrobustness.embeddings;
 
 import java.util.List;
 import java.util.Objects;
