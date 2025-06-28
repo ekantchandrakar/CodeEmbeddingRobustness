@@ -1,4 +1,4 @@
-package org.vectorspacedatabase.vectordb.document;
+package com.codeembeddingrobustness.document;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import org.apache.pdfbox.pdmodel.PDDocument;

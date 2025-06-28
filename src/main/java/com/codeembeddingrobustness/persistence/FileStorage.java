@@ -1,13 +1,14 @@
-package org.vectorspacedatabase.vectordb.persistence;
+package com.codeembeddingrobustness.persistence;
 
+import com.codeembeddingrobustness.document.Document;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.vectorspacedatabase.vectordb.document.Document;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.*;
+import java.util.Map;
 
 public class FileStorage {
 
@@ -68,5 +69,10 @@ public class FileStorage {
         } catch (IOException e) {
             throw new RuntimeException("Error while loading document from file: " + documentPath, e);
         }
+    }
+
+    // Save the cache to /storage/cache.json
+    public void saveCacheToFile(Map<String, Document> cache) {
+        Path cachePath = Paths.get(STORAGE_DIRECTORY, CACHE_FILE);
     }
 }

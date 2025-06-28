@@ -1,4 +1,4 @@
-package org.vectorspacedatabase.vectordb.similaritysearch.distancemetrices;
+package com.codeembeddingrobustness.distancemetrices;
 
 import java.util.List;
 

@@ -1,4 +1,4 @@
-package org.vectorspacedatabase.vectordb.utility;
+package com.codeembeddingrobustness.utility;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 
